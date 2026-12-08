@@ -1,0 +1,15 @@
+creative:
+  name: "Creative Team"
+  desc_en: "Copy, scripts, visual concepts and content plans."
+  desc_ru: "Тексты, сценарии, визуальные концепции и контент-планы."
+  color: "#ff8a3d"
+research:
+  name: "Research"
+  desc_en: "Market research, tool reviews, fact-checking."
+  desc_ru: "Исследования рынка, обзоры инструментов, фактчекинг."
+  color: "#4ea1ff"
+engineering:
+  name: "Engineering"
+  desc_en: "Architecture, integrations, operations and engineering notes."
+  desc_ru: "Архитектура, интеграции, эксплуатация и инженерные заметки."
+  color: "#3ddc97"

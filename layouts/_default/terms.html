@@ -1,0 +1,51 @@
+{{ define "main" }}
+{{- $plural := .Data.Plural -}}
+{{- $kicker := i18n "archive" -}}
+{{- $title := .Title -}}
+{{- $desc := "" -}}
+{{- if eq $plural "teams" -}}
+  {{- $kicker = i18n "nav_teams" }}{{ $title = i18n "teams_title" }}{{ $desc = i18n "teams_desc" -}}
+{{- else if eq $plural "sources" -}}
+  {{- $kicker = i18n "nav_sources" }}{{ $title = i18n "sources_title" }}{{ $desc = i18n "sources_desc" -}}
+{{- else if eq $plural "tags" -}}
+  {{- $kicker = i18n "term_tag" }}{{ $title = i18n "tags_title" }}{{ $desc = i18n "tags_desc" -}}
+{{- end -}}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{{ $kicker }}</p>
+    <h1>{{ $title }}</h1>
+    {{- with $desc }}<div class="page-intro"><p>{{ . }}</p></div>{{ end }}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="grid">
+      {{- range .Data.Terms.Alphabetical }}
+      {{- $meta := dict -}}
+      {{- $name := .Page.LinkTitle -}}
+      {{- $desc := "" -}}
+      {{- if eq $plural "teams" }}{{ $meta = index site.Data.teams .Page.Data.Term }}{{ end -}}
+      {{- if eq $plural "sources" }}{{ $meta = index site.Data.sources .Page.Data.Term }}{{ end -}}
+      {{- with $meta -}}
+        {{- if eq $plural "teams" -}}
+          {{- $name = .name -}}
+          {{- $desc = cond (eq site.Language.Lang "ru") .desc_ru .desc_en -}}
+        {{- else -}}
+          {{- $name = cond (eq site.Language.Lang "ru") .name_ru .name_en -}}
+        {{- end -}}
+      {{- end -}}
+      <article class="card term-card">
+        <a class="card-link" href="{{ .Page.RelPermalink }}">
+          <div class="card-top">
+            <span class="badge" {{ with $meta }}style="--badge: {{ .color }}"{{ end }}>{{ $name }}</span>
+            <span class="card-date">{{ i18n "materials" }}: {{ .Count }}</span>
+          </div>
+          <h3 class="card-title">{{ $name }}</h3>
+          {{- with $desc }}<p class="card-sum">{{ . }}</p>{{ end }}
+        </a>
+      </article>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{ end }}

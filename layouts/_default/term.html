@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{- $plural := .Data.Plural -}}
+{{- $meta := dict -}}
+{{- $desc := "" -}}
+{{- if eq $plural "teams" }}{{ $meta = index site.Data.teams .Data.Term }}{{ end -}}
+{{- if eq $plural "sources" }}{{ $meta = index site.Data.sources .Data.Term }}{{ end -}}
+{{- with $meta -}}
+  {{- if eq $plural "teams" -}}
+    {{- $desc = cond (eq site.Language.Lang "ru") .desc_ru .desc_en -}}
+  {{- end -}}
+{{- end -}}
+{{- $kicker := i18n "archive" -}}
+{{- if eq $plural "teams" }}{{ $kicker = i18n "term_team" }}{{ else if eq $plural "sources" }}{{ $kicker = i18n "term_source" }}{{ else if eq $plural "tags" }}{{ $kicker = i18n "term_tag" }}{{ end -}}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{{ $kicker }}</p>
+    <h1>{{ partial "page-title.html" . }}</h1>
+    {{- with $desc }}<div class="page-intro"><p>{{ . }}</p></div>{{ end }}
+    <p class="muted">{{ i18n "materials" }}: {{ len .Pages }}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    {{- $pag := .Paginate .Pages }}
+    <div class="grid">
+      {{- range $pag.Pages }}{{ partial "card.html" . }}{{ end }}
+    </div>
+    {{- if gt $pag.TotalPages 1 }}
+    <nav class="pager" aria-label="{{ i18n "page" }}">
+      {{- with $pag.Prev }}<a href="{{ .URL }}">{{ i18n "pager_prev" }}</a>{{ else }}<span></span>{{ end }}
+      <span class="muted">{{ i18n "page" }} {{ $pag.PageNumber }} {{ i18n "of" }} {{ $pag.TotalPages }}</span>
+      {{- with $pag.Next }}<a href="{{ .URL }}">{{ i18n "pager_next" }}</a>{{ else }}<span></span>{{ end }}
+    </nav>
+    {{- end }}
+  </div>
+</section>
+{{ end }}

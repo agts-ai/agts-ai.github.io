@@ -1,0 +1,14 @@
+{{- $name := .Title -}}
+{{- if eq .Kind "term" -}}
+  {{- $plural := .Data.Plural -}}
+  {{- $meta := dict -}}
+  {{- if eq $plural "teams" }}{{ $meta = index site.Data.teams .Data.Term }}{{ end -}}
+  {{- if eq $plural "sources" }}{{ $meta = index site.Data.sources .Data.Term }}{{ end -}}
+  {{- with $meta -}}
+    {{- if eq $plural "teams" }}{{ $name = .name }}{{ else }}{{ $name = cond (eq site.Language.Lang "ru") .name_ru .name_en }}{{ end -}}
+  {{- end -}}
+{{- else if eq .Kind "taxonomy" -}}
+  {{- $plural := .Data.Plural -}}
+  {{- if eq $plural "teams" }}{{ $name = i18n "teams_title" }}{{ else if eq $plural "sources" }}{{ $name = i18n "sources_title" }}{{ else if eq $plural "tags" }}{{ $name = i18n "tags_title" }}{{ end -}}
+{{- end -}}
+{{- $name -}}

@@ -1,0 +1,29 @@
+{{ define "main" }}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{{ i18n "kicker_archive" }}</p>
+    <h1>{{ .Title }}</h1>
+    {{- with .Content }}<div class="page-intro">{{ . }}</div>{{ end }}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    {{- $pages := .Pages }}
+    {{- if $pages }}
+    {{- $pag := .Paginate $pages }}
+    <div class="grid">
+      {{- range $pag.Pages }}{{ partial "card.html" . }}{{ end }}
+    </div>
+    {{- if gt $pag.TotalPages 1 }}
+    <nav class="pager" aria-label="{{ i18n "page" }}">
+      {{- with $pag.Prev }}<a href="{{ .URL }}">{{ i18n "pager_prev" }}</a>{{ else }}<span></span>{{ end }}
+      <span class="muted">{{ i18n "page" }} {{ $pag.PageNumber }} {{ i18n "of" }} {{ $pag.TotalPages }}</span>
+      {{- with $pag.Next }}<a href="{{ .URL }}">{{ i18n "pager_next" }}</a>{{ else }}<span></span>{{ end }}
+    </nav>
+    {{- end }}
+    {{- else }}
+    <p class="muted">{{ i18n "empty" }}</p>
+    {{- end }}
+  </div>
+</section>
+{{ end }}

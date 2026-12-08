@@ -1,0 +1,68 @@
+skip_link: "Skip to content"
+theme_toggle: "Toggle theme"
+language: "Language"
+
+nav_articles: "Articles"
+nav_teams: "Teams"
+nav_sources: "Sources"
+nav_about: "About"
+
+hero_kicker: "Team publications"
+hero_title: "Writing, research <br>and engineering notes"
+hero_lead: "A single place where teams publish their work. Every article shows its team and source, so you can see where it came from and how the archive grows."
+btn_all_articles: "All articles"
+btn_teams: "Meet the teams"
+
+stat_articles: "Articles"
+stat_recent: "Last 30 days"
+stat_teams: "Teams"
+stat_sources: "Sources"
+
+section_latest: "Latest"
+section_all: "All articles →"
+section_growth: "Growth by team"
+section_months: "By month"
+total: "total"
+last6: "last 6"
+section_how: "How we publish"
+
+step1_title: "Draft"
+step1_text: "The author adds a Markdown file and fills the header: team, source, summary."
+step2_title: "Review"
+step2_text: "The article stays a draft until someone reviews it and removes the flag."
+step3_title: "Publish"
+step3_text: "A commit to main triggers the build; the site updates in a couple of minutes."
+
+kicker_archive: "Archive"
+empty: "No published articles yet."
+source_label: "Source"
+original_link: "Original →"
+back_all: "← All articles"
+related: "More from the team"
+draft_badge: "Draft"
+
+pager_prev: "← Previous"
+pager_next: "Next →"
+page: "Page"
+of: "of"
+
+footer_about: "Publication hub for the teams. Every article lists its team and source."
+footer_rss: "RSS"
+footer_built: "Built with Hugo"
+
+notfound_title: "Page not found"
+notfound_text: "The article may have moved or is not published yet. Start from the archive."
+
+term_team: "Team"
+term_source: "Source"
+term_tag: "Tag"
+materials: "Materials"
+
+teams_title: "Teams"
+teams_desc: "Who produces the materials: focus, responsibility and the number of publications."
+sources_title: "Sources"
+sources_desc: "Where the materials came from: internal documents, Telegram, the website, video."
+tags_title: "Tags"
+tags_desc: "Thematic collections across all publications."
+
+archive: "Archive"

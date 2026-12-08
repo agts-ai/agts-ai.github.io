@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-about">
+      <div class="footer-brand">AGTS<span class="brand-dim">·AI</span></div>
+      <p class="muted">{{ i18n "footer_about" }}</p>
+    </div>
+    <nav class="footer-links" aria-label="{{ i18n "footer_about" }}">
+      <a href="{{ "articles/" | relLangURL }}">{{ i18n "nav_articles" }}</a>
+      <a href="{{ "index.xml" | relLangURL }}">{{ i18n "footer_rss" }}</a>
+      <a href="https://github.com/agts-ai" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span class="muted">© {{ now.Year }} AGTS AI</span>
+    <span class="muted">{{ i18n "footer_built" }}</span>
+  </div>
+</footer>

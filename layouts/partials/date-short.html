@@ -1,0 +1,5 @@
+{{- if eq site.Language.Lang "ru" -}}
+  {{- .Format "02.01.2006" -}}
+{{- else -}}
+  {{- .Format "Jan 2, 2006" -}}
+{{- end -}}

@@ -1,0 +1,24 @@
+{{- $teamKey := partial "team-key.html" . | string -}}
+{{- $team := false -}}
+{{- with $teamKey }}{{ $team = index site.Data.teams . }}{{ end -}}
+{{- $srcKey := partial "source-key.html" . | string -}}
+{{- $srcName := "" -}}
+{{- with $srcKey }}{{ with index site.Data.sources . }}{{ $srcName = cond (eq site.Language.Lang "ru") .name_ru .name_en }}{{ end }}{{ end -}}
+<article class="card">
+  <a class="card-link" href="{{ .RelPermalink }}">
+    <div class="card-top">
+      {{- with $team }}
+      <span class="badge" style="--badge: {{ .color }}">{{ .name }}</span>
+      {{- else }}
+      <span class="badge">{{ $teamKey | default "—" }}</span>
+      {{- end }}
+      <time class="card-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "date-short.html" .Date }}</time>
+    </div>
+    <h3 class="card-title">{{ .Title }}</h3>
+    <p class="card-sum">{{ with .Params.summary }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}</p>
+    <div class="card-foot">
+      {{- with $srcName }}<span class="src">{{ . }}</span>{{ end }}
+      {{- with .Params.authors }}<span class="authors">{{ delimit . ", " }}</span>{{ end }}
+    </div>
+  </a>
+</article>

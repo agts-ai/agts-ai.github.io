@@ -1,0 +1,38 @@
+baseURL = "https://agts-ai.github.io/"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 12
+
+[taxonomies]
+  team = "teams"
+  source = "sources"
+  tag = "tags"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[languages]
+  [languages.en]
+    contentDir = "content/en"
+    languageName = "English"
+    languageCode = "en-US"
+    weight = 1
+    title = "AGTS AI — Publications"
+    [languages.en.params]
+      description = "Publication hub for AGTS AI teams: articles, research and engineering notes with team and source attribution."
+
+  [languages.ru]
+    contentDir = "content/ru"
+    languageName = "Русский"
+    languageCode = "ru-RU"
+    weight = 2
+    title = "AGTS AI — Публикации"
+    [languages.ru.params]
+      description = "Публикационная площадка команд AGTS AI: тексты, исследования и инженерные заметки с указанием команды и источника."

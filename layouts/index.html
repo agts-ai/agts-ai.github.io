@@ -1,0 +1,116 @@
+{{ define "main" }}
+{{- $pages := where site.RegularPages "Section" "articles" -}}
+{{- $total := len $pages -}}
+{{- $recent := where $pages "Date" "ge" (now.AddDate 0 0 -30) -}}
+{{- $teamRows := slice -}}
+{{- range $key, $meta := site.Data.teams -}}
+  {{- $n := len (where $pages "Params.teams" "intersect" (slice $key)) -}}
+  {{- $teamRows = $teamRows | append (dict "key" $key "name" $meta.name "color" $meta.color "n" $n) -}}
+{{- end -}}
+{{- $srcRows := slice -}}
+{{- range $key, $meta := site.Data.sources -}}
+  {{- $n := len (where $pages "Params.sources" "intersect" (slice $key)) -}}
+  {{- $name := cond (eq site.Language.Lang "ru") $meta.name_ru $meta.name_en -}}
+  {{- $srcRows = $srcRows | append (dict "key" $key "name" $name "n" $n) -}}
+{{- end -}}
+{{- $teamCount := 0 -}}
+{{- range $teamRows }}{{ if gt .n 0 }}{{ $teamCount = add $teamCount 1 }}{{ end }}{{ end -}}
+{{- $srcCount := 0 -}}
+{{- range $srcRows }}{{ if gt .n 0 }}{{ $srcCount = add $srcCount 1 }}{{ end }}{{ end -}}
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker"><span class="dot" aria-hidden="true"></span>{{ i18n "hero_kicker" }}</p>
+    <h1>{{ i18n "hero_title" | safeHTML }}</h1>
+    <p class="lead">{{ i18n "hero_lead" }}</p>
+    <div class="hero-actions">
+      <a class="btn" href="{{ "articles/" | relLangURL }}">{{ i18n "btn_all_articles" }}</a>
+      <a class="btn ghost" href="{{ "teams/" | relLangURL }}">{{ i18n "btn_teams" }}</a>
+    </div>
+    <dl class="stats">
+      <div class="stat"><dt>{{ i18n "stat_articles" }}</dt><dd>{{ $total }}</dd></div>
+      <div class="stat"><dt>{{ i18n "stat_recent" }}</dt><dd>{{ len $recent }}</dd></div>
+      <div class="stat"><dt>{{ i18n "stat_teams" }}</dt><dd>{{ $teamCount }}</dd></div>
+      <div class="stat"><dt>{{ i18n "stat_sources" }}</dt><dd>{{ $srcCount }}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>{{ i18n "section_latest" }}</h2>
+      <a class="more" href="{{ "articles/" | relLangURL }}">{{ i18n "section_all" }}</a>
+    </div>
+    {{- if $pages }}
+    <div class="grid">
+      {{- range first 6 $pages }}{{ partial "card.html" . }}{{ end }}
+    </div>
+    {{- else }}
+    <p class="muted">{{ i18n "empty" }}</p>
+    {{- end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap panels">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>{{ i18n "section_growth" }}</h2>
+        <span class="muted">{{ i18n "total" }} {{ $total }}</span>
+      </div>
+      {{- $den := cond (gt $total 0) $total 1 -}}
+      <ul class="bars">
+        {{- range $teamRows }}
+        {{- if gt .n 0 }}
+        <li class="bar-row">
+          <a class="bar-label" href="{{ printf "teams/%s/" .key | relLangURL }}">{{ .name }}</a>
+          <span class="bar-track"><span class="bar-fill" style="width:{{ div (mul .n 100) $den }}%;--bar:{{ .color }}"></span></span>
+          <span class="bar-val">{{ .n }}</span>
+        </li>
+        {{- end }}
+        {{- end }}
+      </ul>
+    </div>
+    <div class="panel">
+      <div class="panel-head">
+        <h2>{{ i18n "section_months" }}</h2>
+        <span class="muted">{{ i18n "last6" }}</span>
+      </div>
+      {{- $months := first 6 ($pages.GroupByDate "2006-01") -}}
+      {{- $mden := cond (gt $total 0) $total 1 -}}
+      <ul class="bars">
+        {{- range $months }}
+        <li class="bar-row">
+          <span class="bar-label">{{ partial "month-label.html" .Key }}</span>
+          <span class="bar-track"><span class="bar-fill" style="width:{{ div (mul (len .Pages) 100) $mden }}%"></span></span>
+          <span class="bar-val">{{ len .Pages }}</span>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>{{ i18n "section_how" }}</h2></div>
+    <ol class="steps">
+      <li>
+        <span class="step-n">01</span>
+        <h3>{{ i18n "step1_title" }}</h3>
+        <p>{{ i18n "step1_text" }}</p>
+      </li>
+      <li>
+        <span class="step-n">02</span>
+        <h3>{{ i18n "step2_title" }}</h3>
+        <p>{{ i18n "step2_text" }}</p>
+      </li>
+      <li>
+        <span class="step-n">03</span>
+        <h3>{{ i18n "step3_title" }}</h3>
+        <p>{{ i18n "step3_text" }}</p>
+      </li>
+    </ol>
+  </div>
+</section>
+{{ end }}

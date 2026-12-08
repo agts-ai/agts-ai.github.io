@@ -1,0 +1,6 @@
+{{- $m := slice "" "января" "февраля" "марта" "апреля" "мая" "июня" "июля" "августа" "сентября" "октября" "ноября" "декабря" -}}
+{{- if eq site.Language.Lang "ru" -}}
+  {{- printf "%d %s %d" .Day (index $m (int .Month)) .Year -}}
+{{- else -}}
+  {{- .Format "January 2, 2006" -}}
+{{- end -}}

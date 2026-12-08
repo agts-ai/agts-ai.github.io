@@ -1,0 +1,15 @@
+internal:
+  name_en: "Internal materials"
+  name_ru: "Внутренние материалы"
+telegram:
+  name_en: "Telegram"
+  name_ru: "Telegram"
+site:
+  name_en: "Website"
+  name_ru: "Сайт"
+youtube:
+  name_en: "YouTube"
+  name_ru: "YouTube"
+manual:
+  name_en: "Manual"
+  name_ru: "Вручную"

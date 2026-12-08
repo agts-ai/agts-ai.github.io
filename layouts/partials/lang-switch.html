@@ -1,0 +1,9 @@
+{{- $page := . -}}
+<nav class="lang-switch" aria-label="{{ i18n "language" }}">
+  {{- range site.Sites }}
+  {{- $s := . -}}
+  {{- $href := $s.Home.RelPermalink -}}
+  {{- range $page.Translations }}{{ if eq .Language.Lang $s.Language.Lang }}{{ $href = .RelPermalink }}{{ end }}{{ end }}
+  <a href="{{ $href }}" hreflang="{{ $s.Language.LanguageCode }}"{{ if eq $s.Language.Lang $page.Language.Lang }} class="active" aria-current="true"{{ end }}>{{ $s.Language.Lang | upper }}</a>
+  {{- end }}
+</nav>

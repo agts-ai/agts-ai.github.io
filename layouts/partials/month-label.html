@@ -1,0 +1,7 @@
+{{- $m := slice "" "янв" "фев" "мар" "апр" "май" "июн" "июл" "авг" "сен" "окт" "ноя" "дек" -}}
+{{- if eq site.Language.Lang "ru" -}}
+  {{- $p := split . "-" -}}
+  {{- printf "%s %s" (index $m (int (index $p 1))) (index $p 0) -}}
+{{- else -}}
+  {{- (printf "%s-01" .) | time.AsTime | time.Format "Jan 2006" -}}
+{{- end -}}

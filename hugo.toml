@@ -39,5 +39,5 @@ enableRobotsTXT = true
 
 [params]
   googleSiteVerification = "Zu-iI1JVYX8WNtVhsQQ1BdKqy4NLO1VEP60t5NAmY1E"
-  umamiScript = ""
-  umamiWebsiteId = ""
+  umamiScript = "https://umami.ravrich.duckdns.org/script.js"
+  umamiWebsiteId = "fba6048c-5ab2-4950-a352-80da3f988908"

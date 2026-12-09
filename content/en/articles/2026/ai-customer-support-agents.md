@@ -15,6 +15,14 @@ An AI support agent is not a better chatbot. A chatbot answers questions from a 
 
 This guide is about the first 30 days: which queue to pick, what to connect, what to forbid, and how to measure whether it helped.
 
+## Key takeaways
+
+- Pick one queue with high volume, a clear source of truth and a cheap failure.
+- Give the agent read-only access first; scope write actions with limits.
+- Measure deflection, resolution time, escalation quality and CSAT, not "messages handled".
+- Start in shadow mode, then narrow production.
+- A good handoff to a human is a feature, not a failure.
+
 ## Start with one queue, not "support"
 
 "Automate support" is not a project. It is a category. A project has a boundary: one channel, one language, one customer segment, one type of request.

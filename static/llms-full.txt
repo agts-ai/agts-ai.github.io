@@ -1,0 +1,73 @@
+# AGTS AI — full context
+
+AGTS AI builds turnkey, controllable AI agent teams for business. The work
+covers customer support, lead generation, marketing and internal workflows.
+The operating principles are: client-side ownership of roles, memory, logs
+and files; no cloud lock-in; a human in the loop; measurable KPIs.
+
+Website: https://agts-ai.github.io
+Russian: https://agts-ai.github.io/ru/
+Telegram: https://t.me/agtsai
+GitHub: https://github.com/agts-ai
+
+## About AGTS AI
+
+AGTS AI builds turnkey, controllable AI agent teams for business: support,
+leads, marketing and internal workflows. Ownership stays with the client —
+all roles, memory, logs and files remain on their side, with no cloud
+lock-in, measurable KPIs and a human in the loop.
+
+The site is the public archive of the teams' materials: texts, research and
+engineering notes with clear attribution and source.
+
+## AI Customer Support Agents: What to Automate First
+
+URL: https://agts-ai.github.io/articles/2026/ai-customer-support-agents/
+
+Most AI support projects start with a demo. An AI support agent is not a
+better chatbot: a chatbot answers from a script, while an agent can look up
+an order, check a policy, change a status, create a ticket and hand the
+conversation to a human with context. The difference is access and
+accountability.
+
+Start with one queue, not "support". Pick a queue with high volume and
+repetitive work, a clear source of truth, a low cost of a wrong answer and a
+measurable outcome. Good first queues: order status, return eligibility,
+onboarding questions, appointment changes, ticket triage. Bad first queues:
+refunds above a threshold, legal or medical questions, angry customers, and
+anything that requires judgment about money or compliance.
+
+A useful split: the agent identifies the request, fetches order or account
+data read-only, answers known policy questions with a source, and changes an
+address or status within limits. A human handles refunds, angry or
+vulnerable customers, duplicates and abuse.
+
+The first workflow: identify intent and account, fetch the minimum data,
+answer if the source of truth allows it, otherwise summarize and route to
+the right human queue, and log the decision, sources and tool calls. A good
+handoff is a feature, not a failure.
+
+Guardrails before scale: least privilege (read-only by default), a versioned
+source of truth, prompt-injection defenses, PII masking, rate limits and a
+kill switch, an audit trail, and a shadow mode before narrow production.
+
+The 30-day rollout: week 1 — baseline and scope; week 2 — data and tools;
+week 3 — shadow mode; week 4 — narrow production. If the numbers do not
+move, fix the process, not the prompt.
+
+Metrics: deflection rate with a quality check, time to first response,
+resolution time including handoffs, escalation quality, CSAT or complaint
+rate, and cost per resolved case. Avoid the vanity metric "messages
+handled".
+
+The bill has four parts: model usage, orchestration, integrations and human
+review. Integration work — clean order data, permissions, ticket APIs,
+logging — is where the project succeeds or stalls.
+
+## Other pages
+
+- About: https://agts-ai.github.io/about/
+- Articles: https://agts-ai.github.io/articles/
+- Why teams need a dedicated hub: https://agts-ai.github.io/articles/2026/why-a-dedicated-hub/
+- What we publish: formats and rules: https://agts-ai.github.io/articles/2026/formats-and-rules/
+- How article intake works: https://agts-ai.github.io/articles/2026/article-intake/

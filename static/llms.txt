@@ -1,0 +1,32 @@
+# AGTS AI
+
+> AGTS AI builds turnkey, controllable AI agent teams for business: customer support, lead generation, marketing and internal workflows. Client data, roles and logs stay on the client side; humans stay in the loop; KPIs are measurable.
+
+## Key pages
+
+- [Home](https://agts-ai.github.io/): publication hub for AGTS AI teams, with articles, research and engineering notes.
+- [About](https://agts-ai.github.io/about/): what AGTS AI does, how the team works and why ownership stays with the client.
+- [Articles](https://agts-ai.github.io/articles/): the full archive, newest first.
+- [AI Customer Support Agents: What to Automate First](https://agts-ai.github.io/articles/2026/ai-customer-support-agents/): a practical first-30-days guide to AI support agents.
+- [Why teams need a dedicated hub](https://agts-ai.github.io/articles/2026/why-a-dedicated-hub/): why scattered documents fail and what a structured archive changes.
+- [What we publish: formats and rules](https://agts-ai.github.io/articles/2026/formats-and-rules/): editorial formats and minimum requirements.
+- [How article intake works](https://agts-ai.github.io/articles/2026/article-intake/): the path from a draft to a published Hugo page.
+
+## Topics
+
+- AI agents for customer support
+- AI sales agents and lead generation
+- AI agent implementation and rollout
+- self-hosted AI agents, data ownership and security
+- multi-agent orchestration
+- AI automation for small and mid-sized businesses
+
+## Languages
+
+- English: https://agts-ai.github.io/
+- Russian: https://agts-ai.github.io/ru/
+
+## Contact
+
+- Telegram: https://t.me/agtsai
+- GitHub: https://github.com/agts-ai

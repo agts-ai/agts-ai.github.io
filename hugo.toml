@@ -38,6 +38,6 @@ enableRobotsTXT = true
       description = "Публикационная площадка команд AGTS AI: тексты, исследования и инженерные заметки с указанием команды и источника."
 
 [params]
-  googleSiteVerification = ""
+  googleSiteVerification = "Zu-iI1JVYX8WNtVhsQQ1BdKqy4NLO1VEP60t5NAmY1E"
   umamiScript = ""
   umamiWebsiteId = ""

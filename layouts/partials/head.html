@@ -1,5 +1,11 @@
 {{- $pageTitle := partial "page-title.html" . -}}
-{{- $title := cond .IsHome site.Title (printf "%s — %s" $pageTitle site.Title) -}}
+{{- $brand := site.Title -}}
+{{- $title := $pageTitle -}}
+{{- if .IsHome -}}
+  {{- $title = $brand -}}
+{{- else if le (strings.RuneCount (printf "%s — %s" $pageTitle $brand)) 60 -}}
+  {{- $title = printf "%s — %s" $pageTitle $brand -}}
+{{- end -}}
 {{- $desc := or .Params.summary .Params.description site.Params.description -}}
 {{- $ogImage := "" -}}
 {{- with .Params.image }}{{ $ogImage = . | absURL }}{{ end -}}

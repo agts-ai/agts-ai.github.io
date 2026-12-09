@@ -17,8 +17,19 @@ leads, marketing and internal workflows. Ownership stays with the client —
 all roles, memory, logs and files remain on their side, with no cloud
 lock-in, measurable KPIs and a human in the loop.
 
+An AI agent team is not a chatbot with a bigger prompt. It is a set of roles
+that can look up data, use business systems, make bounded decisions, hand
+work to a human and leave an audit trail. The value comes from the process
+around the agent — permissions, sources of truth, escalation and metrics.
+
 The site is the public archive of the teams' materials: texts, research and
 engineering notes with clear attribution and source.
+
+FAQ: an agent team does not replace staff; data and logs stay on the client
+side; success is measured against a pre-launch baseline (deflection with a
+quality check, time to first response, resolution time, escalation quality,
+CSAT, cost per resolved case); a project starts with one process and a
+30-day pilot in shadow mode.
 
 ## AI Customer Support Agents: What to Automate First
 
@@ -68,6 +79,7 @@ logging — is where the project succeeds or stalls.
 
 - About: https://agts-ai.github.io/about/
 - Articles: https://agts-ai.github.io/articles/
+- AI Customer Support Agents (RU): https://agts-ai.github.io/ru/articles/2026/ai-customer-support-agents/
 - Why teams need a dedicated hub: https://agts-ai.github.io/articles/2026/why-a-dedicated-hub/
 - What we publish: formats and rules: https://agts-ai.github.io/articles/2026/formats-and-rules/
 - How article intake works: https://agts-ai.github.io/articles/2026/article-intake/

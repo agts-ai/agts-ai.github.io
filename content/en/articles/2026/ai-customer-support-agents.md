@@ -102,6 +102,8 @@ Avoid one vanity metric: "messages handled". A bot that answers the same wrong t
 
 The bill has four parts: model usage, orchestration, integrations and human review. The first two are usually smaller than the third. The integration work — clean order data, permissions, ticket APIs, logging — is where the project succeeds or stalls. Budget for a human owner who maintains policies, test cases and escalations after launch.
 
+For the ownership and operating model behind these projects, see [About AGTS AI](/about/). The [archive](/articles/) collects the rollout and cost notes as they are published.
+
 ## FAQ
 
 **Is this just a chatbot?** No. A chatbot answers; an agent acts and hands off. If it cannot call a tool or escalate, it is a chatbot with better copy.

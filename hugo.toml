@@ -36,3 +36,8 @@ enableRobotsTXT = true
     title = "AGTS AI — Публикации"
     [languages.ru.params]
       description = "Публикационная площадка команд AGTS AI: тексты, исследования и инженерные заметки с указанием команды и источника."
+
+[params]
+  googleSiteVerification = ""
+  umamiScript = ""
+  umamiWebsiteId = ""

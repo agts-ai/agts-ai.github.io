@@ -100,6 +100,6 @@ No. The agent reads from the sources you already use — a mailbox, a folder, an
     <p>Send the document type, the weekly volume and where the data must stay. You get a plan and a quote within one business day.</p>
   </div>
   <div class="cta-actions">
-    <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request">Email ravsupp@gmail.com</a>
+    <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request" data-umami-event="pilot-email">Email ravsupp@gmail.com</a>
   </div>
 </div>

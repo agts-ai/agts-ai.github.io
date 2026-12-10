@@ -100,6 +100,6 @@ kicker: "Оффер"
     <p>Пришлите тип документов, объём в неделю и где должны лежать данные. План и смету — в течение одного рабочего дня.</p>
   </div>
   <div class="cta-actions">
-    <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request">Написать на ravsupp@gmail.com</a>
+    <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request" data-umami-event="pilot-email">Написать на ravsupp@gmail.com</a>
   </div>
 </div>

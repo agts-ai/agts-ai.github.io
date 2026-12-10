@@ -9,7 +9,7 @@ description: "AGTS AI builds on-prem document agents that summarize contracts, e
     <h1>Contracts, invoices and acceptance<br>certificates, read inside your perimeter</h1>
     <p class="lead">We build AI document agents for companies that process contracts, invoices and acceptance certificates every day. The agent summarizes a document, extracts the terms, flags risks and routes it to the person who decides. It runs on your infrastructure. A pilot takes two weeks and 10–20 of your real documents.</p>
     <div class="hero-actions">
-      <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request">Get the pilot plan</a>
+      <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request" data-umami-event="pilot-email">Get the pilot plan</a>
       <a class="btn ghost" href="/case/creative-team/">See the case</a>
     </div>
   </div>
@@ -131,7 +131,7 @@ description: "AGTS AI builds on-prem document agents that summarize contracts, e
         <p>Send the document type, the weekly volume and where the data must stay. You get a plan and a quote within one business day.</p>
       </div>
       <div class="cta-actions">
-        <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request">Email ravsupp@gmail.com</a>
+        <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request" data-umami-event="pilot-email">Email ravsupp@gmail.com</a>
       </div>
     </div>
   </div>

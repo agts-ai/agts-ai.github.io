@@ -9,7 +9,7 @@ description: "AGTS AI делает ИИ-агентов для договоров
     <h1>Договоры, счета и акты читает агент<br>внутри вашего контура</h1>
     <p class="lead">Мы делаем ИИ-агентов для компаний, где каждый день проходят договоры, счета и акты. Агент читает документ, достаёт условия, помечает риски и передаёт его тому, кто принимает решение. Работает на вашей инфраструктуре. Пилот — две недели на 10–20 ваших документах.</p>
     <div class="hero-actions">
-      <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request">Получите план пилота</a>
+      <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request" data-umami-event="pilot-email">Получите план пилота</a>
       <a class="btn ghost" href="/ru/case/creative-team/">Посмотреть кейс</a>
     </div>
   </div>
@@ -131,7 +131,7 @@ description: "AGTS AI делает ИИ-агентов для договоров
         <p>Пришлите тип документов, объём в неделю и где должны лежать данные. План и смету — в течение одного рабочего дня.</p>
       </div>
       <div class="cta-actions">
-        <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request">Написать на ravsupp@gmail.com</a>
+        <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request" data-umami-event="pilot-email">Написать на ravsupp@gmail.com</a>
       </div>
     </div>
   </div>

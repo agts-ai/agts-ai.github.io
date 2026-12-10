@@ -8,7 +8,7 @@
       <a href="{{ "offer/" | relLangURL }}">{{ i18n "nav_offer" }}</a>
       <a href="{{ "pilot/" | relLangURL }}">{{ i18n "nav_pilot" }}</a>
       <a href="{{ "articles/" | relLangURL }}">{{ i18n "nav_articles" }}</a>
-      <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      <a href="mailto:{{ site.Params.email }}" data-umami-event="footer-email">{{ site.Params.email }}</a>
       <a href="{{ "index.xml" | relLangURL }}">{{ i18n "footer_rss" }}</a>
       <a href="https://github.com/agts-ai" rel="noopener">GitHub</a>
     </nav>

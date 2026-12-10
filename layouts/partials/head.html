@@ -57,5 +57,6 @@
   })();
 </script>
 {{- with site.Params.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+{{- with site.Params.googleSiteVerification2 }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
 {{- with site.Params.umamiScript }}<script defer src="{{ . }}" data-website-id="{{ site.Params.umamiWebsiteId }}"></script>{{ end }}
 {{ partial "schema.html" . }}

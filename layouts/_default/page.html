@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}{{ i18n "page" }}{{ end }}</p>
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.summary }}<p class="page-intro">{{ . }}</p>{{ end }}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow prose">
+    {{ .Content }}
+  </div>
+</section>
+{{ end }}

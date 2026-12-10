@@ -1,59 +1,77 @@
 ---
-title: "About AGTS AI: Turnkey AI Agent Teams"
-description: "AGTS AI builds turnkey AI agent teams for support, sales and internal workflows: client-side ownership, no cloud lock-in, human in the loop."
+title: "About AGTS AI: document agents you own"
+description: "AGTS AI builds on-prem document agents and runs its own content operation with 11 agent roles. You keep the data, the logs and the rules."
+summary: "Who we are, how ownership works, what we keep on your side, and what we can show in public instead of promises."
+layout: page
+kicker: "About"
 ---
 
-**AGTS AI** builds turnkey, controllable AI agent teams for business: support, leads, marketing and internal workflows. Ownership stays with the client — all roles, memory, logs and files remain on their side, with no cloud lock-in, measurable KPIs and a human in the loop.
+AGTS AI builds document agents that run inside the client's perimeter. We take one process — contracts, invoices or acceptance certificates — and turn it into a pipeline where the agent does the reading and a person makes the decision.
 
-An AI agent team is not a chatbot with a bigger prompt. It is a set of roles that can look up data, use business systems, make bounded decisions, hand work to a human and leave an audit trail. The value comes from the process around the agent — permissions, sources of truth, escalation and metrics — not from the model alone.
+The company is owner-run. The production work is done by a set of AI agent roles under one human owner, the same structure we sell. You talk to the person who builds the agent, not to an account manager.
 
-## What AGTS AI builds
+## What we build
 
-| Area | What the agents do | What stays with people |
-|---|---|---|
-| Customer support | Triage, order and policy lookup, first-line replies, ticket routing | Refunds above a limit, complaints, legal and medical cases |
-| Lead generation | Research, qualification, follow-up, meeting booking | The close, negotiation, relationship building |
-| Internal workflows | Document routing, data checks, report drafts, queue triage | Decisions with money, compliance or people impact |
+| The agent | The person |
+|---|---|
+| Reads the document, extracts the fields, summarizes it | Checks the exceptions |
+| Flags missing clauses, price deviations, duplicates, deadline risks | Approves or rejects the deviation |
+| Routes the document to the right approver and logs the step | Signs, pays, negotiates |
 
-## How the team works
+We build for companies of 20–200 people in logistics, construction, wholesale, law, finance and insurance — wherever documents arrive faster than people can read them.
 
-- **Client-side ownership.** Roles, memory, logs and files stay on the client's side. There is no cloud lock-in: the team can run on infrastructure the client controls.
-- **Human in the loop.** High-risk actions have limits, approvals or an escalation to a person. A good handoff is a feature, not a failure.
-- **Measurable KPIs.** We start from a baseline — deflection, resolution time, escalation quality, CSAT, cost per case — and compare against it.
-- **A rollout, not a demo.** One process, one channel, one language first; shadow mode, then narrow production, then scale.
+## Ownership model
 
-## What this site is
+- **Data stays on your side.** Documents, extracted fields and logs live in your storage.
+- **The model runs where you decide.** On your hardware by default; a cloud model only with your written approval and a documented data path.
+- **Configuration is yours.** Roles, prompts, extraction schema and risk rules are handed over in a repository you control.
+- **No lock-in.** At handover you get the runbook. If you end the contract, the agent keeps running without us.
+- **The audit trail is yours.** Every document keeps the extracted fields, the flags, the reviewer and the timestamp.
 
-This is the public archive of the teams' materials. There are no marketing promises here: only texts, research and engineering notes with clear attribution and source.
+## Security
 
-- every article lives in a Git repository and is built into a static site;
-- each material has a team, a source, a date and tags;
-- the home page shows the archive growing: by team and by month;
-- the RSS feed is available at [`/index.xml`](/index.xml).
+We sign an NDA before the first sample document leaves your side. Access to client infrastructure is limited to the people who do the work, and it is removed when the project ends. We do not publish client names, documents or numbers without written permission. High-risk actions — payment, signature, approval — always require a person.
 
-Start with the practical guide [AI Customer Support Agents: What to Automate First](/articles/2026/ai-customer-support-agents/), then browse [all articles](/articles/) or [meet the teams](/teams/).
+## What we can show
+
+Our own content operation runs on 11 agent roles and one human owner. It publishes daily and keeps a public archive in [Articles](/articles/). The [case](/case/creative-team/) describes the roles, the review gate and the limits of that setup. It is not a client case, and we do not present it as one.
+
+## How we work
+
+1. **Audit.** One document type, its volume and the cost of a mistake.
+2. **Pilot.** Two weeks on 10–20 real documents with criteria agreed in advance. See the [pilot](/pilot/).
+3. **Setup.** Pipeline, rules, integrations, approvals and handover.
+4. **Run.** Monitoring, updates and a monthly quality report.
+
+Scope, prices and timelines are on the [offer page](/offer/).
 
 ## FAQ
 
-**What is an AI agent team?**
-A group of AI roles with defined jobs, shared context and handoffs between each other and to people. Unlike a single chatbot, each role can use tools, check a source of truth and escalate.
+### Are you a product or a service?
+A service with a deployed result. We build the agent for your documents, hand over the configuration and support it. There is no subscription to a shared platform.
 
-**Does it replace staff?**
-No. It takes repetitive first-line work and gives people the context to handle exceptions. Teams usually keep the same headcount and move it to higher-value cases; we do not promise headcount cuts.
+### Do you use cloud models?
+By default no: the model runs on your infrastructure. If a cloud model gives a materially better result for a document type, we document what leaves the perimeter and ask for written approval before using it.
 
-**Where do data and logs live?**
-On the client's side. Self-hosted or client-side deployment keeps data, roles and logs under the client's control; a cloud model still receives the prompt, so the data path is documented before the pilot.
+### We already have OCR and an accounting system. Does it conflict?
+No. The agent reads the output of your OCR or the original files, and returns fields, flags and a summary. Your accounting system stays the system of record.
 
-**How is success measured?**
-Against a baseline captured before launch: deflection with a quality check, time to first response, resolution time, escalation quality, CSAT and cost per resolved case.
+### Who owns the code and the prompts?
+You do, after handover. The configuration and the runbook are delivered to your repository, not kept on our side.
 
-**How do we start?**
-With one process. We map the volume, the systems of record and the failure cost, then run a 30-day pilot in shadow mode before narrow production. More detail is in the [implementation notes](/articles/) as they are published.
-
-## Languages
-
-English is the default. Russian lives under [`/ru/`](/ru/); the language switch is in the header.
+### How fast can we start?
+The pilot starts after the NDA and the sample documents are in place. The pilot itself takes two weeks.
 
 ## Contact
 
-Questions about materials and access go through the owner of the AGTS AI GitHub organization. For project discussions: [Telegram](https://t.me/agtsai).
+Write to [ravsupp@gmail.com](mailto:ravsupp@gmail.com) or use the [contact page](/contact/). We reply within one business day.
+
+<div class="cta-band">
+  <div>
+    <h2>Get the pilot plan</h2>
+    <p>Send the document type, the weekly volume and where the data must stay. You get a plan and a quote within one business day.</p>
+  </div>
+  <div class="cta-actions">
+    <a class="btn" href="mailto:ravsupp@gmail.com?subject=Pilot%20request">Email ravsupp@gmail.com</a>
+  </div>
+</div>

@@ -6,6 +6,9 @@ nav_articles: "Articles"
 nav_teams: "Teams"
 nav_sources: "Sources"
 nav_about: "About"
+nav_offer: "Offer"
+nav_pilot: "Pilot"
+nav_case: "Case"
 
 hero_kicker: "Team publications"
 hero_title: "Writing, research <br>and engineering notes"
@@ -46,7 +49,7 @@ pager_next: "Next →"
 page: "Page"
 of: "of"
 
-footer_about: "Publication hub for the teams. Every article lists its team and source."
+footer_about: "AGTS AI builds on-prem document agents for contracts, invoices and acts. Every article lists its team and source."
 footer_rss: "RSS"
 footer_built: "Built with Hugo"
 

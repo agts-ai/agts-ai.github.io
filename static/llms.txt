@@ -1,25 +1,25 @@
 # AGTS AI
 
-> AGTS AI builds turnkey, controllable AI agent teams for business: customer support, lead generation, marketing and internal workflows. Client data, roles and logs stay on the client side; humans stay in the loop; KPIs are measurable.
+> AGTS AI builds on-prem AI document agents for contracts, invoices and acceptance certificates. The agent reads a document, extracts the terms, flags risks and routes it to the person who decides. Documents, logs and rules stay on the client side; a human approves every high-risk action.
 
 ## Key pages
 
-- [Home](https://agts-ai.github.io/): publication hub for AGTS AI teams, with articles, research and engineering notes.
-- [About](https://agts-ai.github.io/about/): what AGTS AI does, how the team works and why ownership stays with the client.
-- [Articles](https://agts-ai.github.io/articles/): the full archive, newest first.
-- [AI Customer Support Agents: What to Automate First](https://agts-ai.github.io/articles/2026/ai-customer-support-agents/): a practical first-30-days guide to AI support agents.
-- [Why teams need a dedicated hub](https://agts-ai.github.io/articles/2026/why-a-dedicated-hub/): why scattered documents fail and what a structured archive changes.
-- [What we publish: formats and rules](https://agts-ai.github.io/articles/2026/formats-and-rules/): editorial formats and minimum requirements.
-- [How article intake works](https://agts-ai.github.io/articles/2026/article-intake/): the path from a draft to a published Hugo page.
+- [Home](https://agts-ai.github.io/): what we build, how the pilot works and the price ranges.
+- [Offer](https://agts-ai.github.io/offer/): what is included, who it is for, ownership, security and FAQ.
+- [Pilot](https://agts-ai.github.io/pilot/): two weeks, 10–20 real documents, three measured criteria, credited to setup.
+- [Case](https://agts-ai.github.io/case/creative-team/): our own AI content operation — 11 agent roles, one human owner, a daily public archive.
+- [About](https://agts-ai.github.io/about/): who we are, how ownership works and what we can show in public.
+- [Contact](https://agts-ai.github.io/contact/): ravsupp@gmail.com, reply within one business day.
+- [Articles](https://agts-ai.github.io/articles/): the public archive, newest first.
 
 ## Topics
 
-- AI agents for customer support
-- AI sales agents and lead generation
-- AI agent implementation and rollout
-- self-hosted AI agents, data ownership and security
-- multi-agent orchestration
-- AI automation for small and mid-sized businesses
+- on-prem AI document agents
+- AI contract review and clause extraction
+- invoice and acceptance certificate matching
+- human-in-the-loop approval and audit trails
+- self-hosted AI, data ownership and security
+- AI agent teams for business operations
 
 ## Languages
 
@@ -28,5 +28,6 @@
 
 ## Contact
 
-- Telegram: https://t.me/agtsai
+- Email: ravsupp@gmail.com
+- Telegram: https://t.me/agtsai (Russian-language requests)
 - GitHub: https://github.com/agts-ai

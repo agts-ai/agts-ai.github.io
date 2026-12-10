@@ -5,9 +5,10 @@
       <span>AGTS<span class="brand-dim">·AI</span></span>
     </a>
     <nav class="nav" aria-label="{{ i18n "nav_articles" }}">
+      <a href="{{ "offer/" | relLangURL }}">{{ i18n "nav_offer" }}</a>
+      <a href="{{ "pilot/" | relLangURL }}">{{ i18n "nav_pilot" }}</a>
+      <a href="{{ "case/creative-team/" | relLangURL }}">{{ i18n "nav_case" }}</a>
       <a href="{{ "articles/" | relLangURL }}">{{ i18n "nav_articles" }}</a>
-      <a href="{{ "teams/" | relLangURL }}">{{ i18n "nav_teams" }}</a>
-      <a href="{{ "sources/" | relLangURL }}">{{ i18n "nav_sources" }}</a>
       <a href="{{ "about/" | relLangURL }}">{{ i18n "nav_about" }}</a>
     </nav>
     {{ partial "lang-switch.html" . }}

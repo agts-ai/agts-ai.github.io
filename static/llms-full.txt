@@ -1,35 +1,55 @@
 # AGTS AI — full context
 
-AGTS AI builds turnkey, controllable AI agent teams for business. The work
-covers customer support, lead generation, marketing and internal workflows.
-The operating principles are: client-side ownership of roles, memory, logs
-and files; no cloud lock-in; a human in the loop; measurable KPIs.
+AGTS AI builds on-prem AI document agents for contracts, invoices and
+acceptance certificates. The agent reads a document, extracts the terms,
+flags risks and routes it to the person who decides. Documents, extracted
+data, logs and rules stay on the client side; a human approves every
+high-risk action.
 
 Website: https://agts-ai.github.io
 Russian: https://agts-ai.github.io/ru/
+Email: ravsupp@gmail.com
 Telegram: https://t.me/agtsai
 GitHub: https://github.com/agts-ai
 
-## About AGTS AI
+## Offer
 
-AGTS AI builds turnkey, controllable AI agent teams for business: support,
-leads, marketing and internal workflows. Ownership stays with the client —
-all roles, memory, logs and files remain on their side, with no cloud
-lock-in, measurable KPIs and a human in the loop.
+- Document types: contracts, invoices, acceptance certificates, incoming
+  documents.
+- Pilot: two weeks, 10–20 real documents, three measured criteria
+  (extraction accuracy, review time, risk flags), $500–1,000, credited to
+  setup.
+- Setup: $3,000–5,000 depending on document types, integrations and
+  security requirements.
+- Run: $500–1,000 per month — monitoring, updates, a monthly quality
+  report and a named contact.
+- Russian market prices: 30,000–50,000 RUB pilot, 150,000–250,000 RUB
+  setup, 30,000–50,000 RUB per month.
+- Payment: Russian clients — sole proprietor (IP), no VAT; international
+  clients — mellow.io global invoicing.
 
-An AI agent team is not a chatbot with a bigger prompt. It is a set of roles
-that can look up data, use business systems, make bounded decisions, hand
-work to a human and leave an audit trail. The value comes from the process
-around the agent — permissions, sources of truth, escalation and metrics.
+## Ownership and security
 
-The site is the public archive of the teams' materials: texts, research and
-engineering notes with clear attribution and source.
+- On-prem by default: documents, extracted data and logs stay in the
+  client's perimeter.
+- NDA before the first sample document.
+- The model runs on the client's hardware, or on infrastructure the client
+  approves in writing.
+- Roles, prompts, extraction schema and risk rules are handed over in a
+  repository the client controls.
+- Human in the loop: the agent never approves, pays or signs.
+- The audit trail — extracted fields, flags, reviewer and timestamp —
+  belongs to the client.
 
-FAQ: an agent team does not replace staff; data and logs stay on the client
-side; success is measured against a pre-launch baseline (deflection with a
-quality check, time to first response, resolution time, escalation quality,
-CSAT, cost per resolved case); a project starts with one process and a
-30-day pilot in shadow mode.
+## Case: Creative Teams
+
+AGTS AI runs its own content operation with 11 agent roles and one human
+owner. It publishes every day and keeps a public archive. The case shows
+the structure we reuse for documents: one role, one job; a review gate
+before release; logs as an audit trail; one accountable person. It is not
+a client case and it does not claim document-extraction accuracy.
+
+## Articles
 
 ## AI Customer Support Agents: What to Automate First
 

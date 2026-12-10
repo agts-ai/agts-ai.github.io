@@ -24,20 +24,21 @@ enableRobotsTXT = true
     languageName = "English"
     languageCode = "en-US"
     weight = 1
-    title = "AGTS AI — Publications"
+    title = "AGTS AI — On-Prem AI Document Agents"
     [languages.en.params]
-      description = "Publication hub for AGTS AI teams: articles, research and engineering notes with team and source attribution."
+      description = "AGTS AI builds on-prem AI document agents for contracts, invoices and acts: a two-week pilot, client-side ownership and human approval."
 
   [languages.ru]
     contentDir = "content/ru"
     languageName = "Русский"
     languageCode = "ru-RU"
     weight = 2
-    title = "AGTS AI — Публикации"
+    title = "AGTS AI — ИИ-агенты для документов"
     [languages.ru.params]
-      description = "Публикационная площадка команд AGTS AI: тексты, исследования и инженерные заметки с указанием команды и источника."
+      description = "AGTS AI делает ИИ-агентов для документов на стороне клиента: договоры, акты, счета. Пилот за две недели, данные и логи остаются у клиента."
 
 [params]
   googleSiteVerification = "Zu-iI1JVYX8WNtVhsQQ1BdKqy4NLO1VEP60t5NAmY1E"
+  email = "ravsupp@gmail.com"
   umamiScript = "https://umami.ravrich.duckdns.org/script.js"
   umamiWebsiteId = "fba6048c-5ab2-4950-a352-80da3f988908"

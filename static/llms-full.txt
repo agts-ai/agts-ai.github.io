@@ -51,6 +51,31 @@ a client case and it does not claim document-extraction accuracy.
 
 ## Articles
 
+### Contract review guides
+
+**The Real Cost of Manual Contract Review** — https://agts-ai.github.io/articles/2026/manual-contract-review-cost/
+Manual contract review costs hours, mistakes and waiting. The page gives a
+formula: hours × loaded rate + mistake cost × probability + cost of waiting,
+with a table of example rates and the order of a 30-day start.
+
+**Contract Review Automation: What to Automate First** — https://agts-ai.github.io/articles/2026/what-to-automate-first-contract-review/
+Start with one document type and one queue. Count four numbers by hand for
+two weeks — volume, minutes per document, returns and errors, days to
+signature — then automate the step where documents actually wait, often the
+approval queue rather than the reading.
+
+**On-Prem AI Agents for Contracts: Where Data Goes** — https://agts-ai.github.io/articles/2026/on-prem-ai-contracts-where-data-goes/
+A contract that goes through an AI agent leaves three copies: on disk, in
+the model, in the logs. On-prem answers for storage and logs; the model is
+the one stop that can sit outside the perimeter. Three setups — fully local,
+hybrid, cloud — and the questions to ask a vendor about each.
+
+**How to Measure an AI Contract Pilot: Three Numbers** — https://agts-ai.github.io/articles/2026/2-week-pilot-10-contracts-what-we-measure/
+A pilot measures three numbers on the client's documents, with thresholds
+agreed before the first file: extraction accuracy per field on a labelled
+set, minutes per document against a baseline, and risk flags a reviewer
+accepted. A pilot can pass on accuracy and fail on time.
+
 ## AI Customer Support Agents: What to Automate First
 
 URL: https://agts-ai.github.io/articles/2026/ai-customer-support-agents/
@@ -97,6 +122,9 @@ logging — is where the project succeeds or stalls.
 
 ## Other pages
 
+- Offer: https://agts-ai.github.io/offer/
+- Pilot: https://agts-ai.github.io/pilot/
+- Contact: https://agts-ai.github.io/contact/
 - About: https://agts-ai.github.io/about/
 - Articles: https://agts-ai.github.io/articles/
 - AI Customer Support Agents (RU): https://agts-ai.github.io/ru/articles/2026/ai-customer-support-agents/

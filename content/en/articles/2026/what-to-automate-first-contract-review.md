@@ -1,11 +1,11 @@
 ---
-title: "What to Automate First in Contract Review"
+title: "Contract Review Automation: What to Automate First"
 date: 2026-12-11T12:00:00+03:00
 authors: ["AGTS AI"]
 teams: ["engineering"]
 sources: ["internal"]
 tags: ["contract review", "document automation", "workflow", "AI agents", "process"]
-summary: "One document type and one queue first, then two weeks of manual numbers, then one automated step. The sequence I use before any pilot."
+summary: "One document type and one queue first, two weeks of manual numbers, then one automated step. The order to follow before any AI contract pilot."
 draft: false
 ---
 

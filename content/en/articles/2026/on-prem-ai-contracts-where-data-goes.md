@@ -1,11 +1,11 @@
 ---
-title: "On-Prem AI for Contracts: Where Your Data Goes"
+title: "On-Prem AI Agents for Contracts: Where Data Goes"
 date: 2026-12-12T12:00:00+03:00
 authors: ["AGTS AI"]
 teams: ["engineering"]
 sources: ["internal"]
 tags: ["on-prem", "contract review", "AI agents", "data privacy", "architecture"]
-summary: "A contract leaves three copies: on disk, in the model, in the logs. On-prem answers for two of them. Here is the path, step by step."
+summary: "An on-prem AI agent leaves three copies of a contract: on disk, in the model, in the logs. The data path, step by step, and what to ask a vendor."
 draft: false
 ---
 

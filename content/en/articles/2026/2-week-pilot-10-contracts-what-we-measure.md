@@ -1,11 +1,11 @@
 ---
-title: "A 2-Week Pilot on 10 Contracts: What We Measure"
+title: "How to Measure an AI Contract Pilot: Three Numbers"
 date: 2026-12-13T12:00:00+03:00
 authors: ["AGTS AI"]
 teams: ["engineering"]
 sources: ["internal"]
 tags: ["contract review", "AI pilots", "evaluation", "AI agents", "operations"]
-summary: "A pilot measures three numbers on your documents, with the thresholds agreed before the first file. Otherwise it is a demo with a report."
+summary: "Extraction per field, minutes per document and accepted risk flags: how to set thresholds before the first file so a pilot can say stop."
 draft: false
 ---
 

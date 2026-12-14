@@ -12,6 +12,13 @@
 - [Contact](https://agts-ai.github.io/contact/): ravsupp@gmail.com, reply within one business day.
 - [Articles](https://agts-ai.github.io/articles/): the public archive, newest first.
 
+## Contract review guides
+
+- [The Real Cost of Manual Contract Review](https://agts-ai.github.io/articles/2026/manual-contract-review-cost/): a formula to price the hours, mistakes and waiting with your own numbers.
+- [Contract Review Automation: What to Automate First](https://agts-ai.github.io/articles/2026/what-to-automate-first-contract-review/): one document type, one queue, two weeks of manual numbers.
+- [On-Prem AI Agents for Contracts: Where Data Goes](https://agts-ai.github.io/articles/2026/on-prem-ai-contracts-where-data-goes/): the three copies of a contract and which of them the client controls.
+- [How to Measure an AI Contract Pilot: Three Numbers](https://agts-ai.github.io/articles/2026/2-week-pilot-10-contracts-what-we-measure/): extraction per field, review time and accepted risk flags, with thresholds set before the first file.
+
 ## Topics
 
 - on-prem AI document agents

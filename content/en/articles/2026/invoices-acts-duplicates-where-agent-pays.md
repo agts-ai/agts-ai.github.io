@@ -1,15 +1,15 @@
 ---
-title: "Invoices, Acts, Duplicates: Where the Agent Pays for Itself"
+title: "AI Invoice Matching: Contracts, Acts and Duplicates"
 date: 2026-12-17T12:00:00+03:00
 authors: ["AGTS AI"]
 teams: ["engineering"]
 sources: ["internal"]
 tags: ["invoices", "document agents", "invoice matching", "duplicates", "accounts payable"]
-summary: "Invoices, acts and duplicates are where a document agent returns its cost first: match, check, flag — a person releases the payment."
+summary: "AI invoice matching checks an invoice against the contract, purchase order and act — amounts, VAT, dates, duplicates — before a person releases payment."
 draft: false
 ---
 
-The invoice queue is where a document agent pays for itself first. Not contracts. An invoice looks small and is not: it's a claim with three references — a contract, a purchase order and an acceptance act — and it is checked against all three before money moves. The agent matches and checks amounts, VAT, dates, bank details, duplicates, flags an exception and routes it. It doesn't pay; a person releases the payment.
+The invoice queue is where a document agent pays for itself first. Not contracts. AI invoice matching is the step that makes that work: an invoice is a claim with three references — a contract, a purchase order and an acceptance act — and it is checked against all three before money moves. The agent matches and checks amounts, VAT, dates, bank details, duplicates, flags an exception and routes it. It doesn't pay; a person releases the payment.
 
 I build on-prem document agents for contracts, invoices and acceptance acts. For an owner or operations director of a 20–200 person company with a steady invoice flow: logistics, construction, wholesale, law, finance, insurance.
 

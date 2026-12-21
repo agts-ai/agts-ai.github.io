@@ -36,7 +36,7 @@ GitHub: https://github.com/agts-ai
 - The model runs on the client's hardware, or on infrastructure the client
   approves in writing.
 - Roles, prompts, extraction schema and risk rules are handed over in a
-  repository the client controls.
+  repository the client controls at handover.
 - Human in the loop: the agent never approves, pays or signs.
 - The audit trail — extracted fields, flags, reviewer and timestamp —
   belongs to the client.
@@ -76,49 +76,51 @@ agreed before the first file: extraction accuracy per field on a labelled
 set, minutes per document against a baseline, and risk flags a reviewer
 accepted. A pilot can pass on accuracy and fail on time.
 
-## AI Customer Support Agents: What to Automate First
+**Cloud AI vs On-Prem Document Agent: Where the Line Sits** — https://agts-ai.github.io/articles/2026/cloud-ai-vs-on-prem-document-agent/
+Cloud or on-prem is the wrong question; the right one is what crosses the
+line. Storage, model and logs decide what leaves. Compares year-one cost for
+one scope — pilot, setup, support, client hardware — and where each setup
+breaks.
 
-URL: https://agts-ai.github.io/articles/2026/ai-customer-support-agents/
+**AI Invoice Matching: Contracts, Acts and Duplicates** — https://agts-ai.github.io/articles/2026/invoices-acts-duplicates-where-agent-pays/
+An invoice is a claim with three references: contract, purchase order and
+acceptance act. Three-way match, five checks (amount, VAT, dates, bank
+details, duplicate). The agent matches, checks, flags and routes; a person
+releases the payment. Includes payback arithmetic and stated limits.
 
-Most AI support projects start with a demo. An AI support agent is not a
-better chatbot: a chatbot answers from a script, while an agent can look up
-an order, check a policy, change a status, create a ticket and hand the
-conversation to a human with context. The difference is access and
-accountability.
+**The Approval Gate: What a Document Agent Never Does Alone** — https://agts-ai.github.io/articles/2026/approval-gate-document-agent/
+A document agent never approves, pays or signs. It reads, extracts, checks,
+flags and routes, then stops at the approval gate: threshold, risk rules,
+exception queue and log. Routing and approvals are part of setup, not the
+two-week pilot.
 
-Start with one queue, not "support". Pick a queue with high volume and
-repetitive work, a clear source of truth, a low cost of a wrong answer and a
-measurable outcome. Good first queues: order status, return eligibility,
-onboarding questions, appointment changes, ticket triage. Bad first queues:
-refunds above a threshold, legal or medical questions, angry customers, and
-anything that requires judgment about money or compliance.
+**The Handover: What You Keep When the Agent Stays** — https://agts-ai.github.io/articles/2026/handover-what-you-keep/
+At handover the client gets the configuration and the runbook. Documents,
+extracted data, logs, roles, prompts, risk rules and the model stay on the
+client's side. If the contract ends, the agent keeps working on the client's
+infrastructure; updates stop.
 
-A useful split: the agent identifies the request, fetches order or account
-data read-only, answers known policy questions with a source, and changes an
-address or status within limits. A human handles refunds, angry or
-vulnerable customers, duplicates and abuse.
+**When an AI Contract Agent Misses a Clause: What Happens** — https://agts-ai.github.io/articles/2026/when-ai-misses-a-clause/
+A missed clause is a process event, not a scandal: a stop, a review, a test
+case, a rule change, a full-set re-run and a date. The signature stays with
+a person. The procedure is agreed before the first document.
 
-The first workflow: identify intent and account, fetch the minimum data,
-answer if the source of truth allows it, otherwise summarize and route to
-the right human queue, and log the decision, sources and tool calls. A good
-handoff is a feature, not a failure.
+**Before the Pilot: The Audit That Sets the Scope** — https://agts-ai.github.io/articles/2026/audit-before-the-pilot/
+The first step is an audit, not a quote: document type, weekly volume, cost
+of a mistake and where the data may live. The quote follows the audit;
+the pilot fee is credited to setup. A pilot can pass on accuracy and fail on
+time.
 
-Guardrails before scale: least privilege (read-only by default), a versioned
-source of truth, prompt-injection defenses, PII masking, rate limits and a
-kill switch, an audit trail, and a shadow mode before narrow production.
+**How We Built an AI Team That Publishes Every Day** — https://agts-ai.github.io/articles/2026/ai-team-publishes-every-day/
+11 agent roles and one owner ship a daily issue with a review gate, a live
+URL check and a public archive. Covers what ships, how one issue moves,
+what stays with the human and where the chain broke.
 
-The 30-day rollout: week 1 — baseline and scope; week 2 — data and tools;
-week 3 — shadow mode; week 4 — narrow production. If the numbers do not
-move, fix the process, not the prompt.
+### Legacy (pre-repositioning)
 
-Metrics: deflection rate with a quality check, time to first response,
-resolution time including handoffs, escalation quality, CSAT or complaint
-rate, and cost per resolved case. Avoid the vanity metric "messages
-handled".
-
-The bill has four parts: model usage, orchestration, integrations and human
-review. Integration work — clean order data, permissions, ticket APIs,
-logging — is where the project succeeds or stalls.
+**AI Customer Support Agents: What to Automate First** — https://agts-ai.github.io/articles/2026/ai-customer-support-agents/
+Published 2026-12-09 under the earlier positioning. Not the current offer;
+kept live for long-tail reference only.
 
 ## Other pages
 
@@ -126,8 +128,9 @@ logging — is where the project succeeds or stalls.
 - Pilot: https://agts-ai.github.io/pilot/
 - Contact: https://agts-ai.github.io/contact/
 - About: https://agts-ai.github.io/about/
+- Case: https://agts-ai.github.io/case/creative-team/
 - Articles: https://agts-ai.github.io/articles/
-- AI Customer Support Agents (RU): https://agts-ai.github.io/ru/articles/2026/ai-customer-support-agents/
+- Russian articles: https://agts-ai.github.io/ru/articles/
 - Why teams need a dedicated hub: https://agts-ai.github.io/articles/2026/why-a-dedicated-hub/
 - What we publish: formats and rules: https://agts-ai.github.io/articles/2026/formats-and-rules/
 - How article intake works: https://agts-ai.github.io/articles/2026/article-intake/

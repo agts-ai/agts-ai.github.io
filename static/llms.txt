@@ -18,14 +18,20 @@
 - [Contract Review Automation: What to Automate First](https://agts-ai.github.io/articles/2026/what-to-automate-first-contract-review/): one document type, one queue, two weeks of manual numbers.
 - [On-Prem AI Agents for Contracts: Where Data Goes](https://agts-ai.github.io/articles/2026/on-prem-ai-contracts-where-data-goes/): the three copies of a contract and which of them the client controls.
 - [How to Measure an AI Contract Pilot: Three Numbers](https://agts-ai.github.io/articles/2026/2-week-pilot-10-contracts-what-we-measure/): extraction per field, review time and accepted risk flags, with thresholds set before the first file.
+- [Cloud AI vs On-Prem Document Agent: Where the Line Sits](https://agts-ai.github.io/articles/2026/cloud-ai-vs-on-prem-document-agent/): storage, model and logs; what leaves your perimeter and what year one costs.
+- [AI Invoice Matching: Contracts, Acts and Duplicates](https://agts-ai.github.io/articles/2026/invoices-acts-duplicates-where-agent-pays/): three references and five checks before a person releases the payment.
+- [The Approval Gate: What a Document Agent Never Does Alone](https://agts-ai.github.io/articles/2026/approval-gate-document-agent/): the agent reads, extracts, flags and routes; a person decides.
+- [The Handover: What You Keep When the Agent Stays](https://agts-ai.github.io/articles/2026/handover-what-you-keep/): configuration, runbook and data stay on your side.
+- [When an AI Contract Agent Misses a Clause: What Happens](https://agts-ai.github.io/articles/2026/when-ai-misses-a-clause/): a stop, a review, a test, a rule change and a date.
+- [Before the Pilot: The Audit That Sets the Scope](https://agts-ai.github.io/articles/2026/audit-before-the-pilot/): the four answers that fix the quote before a price is named.
 
 ## Topics
 
 - on-prem AI document agents
 - AI contract review and clause extraction
-- invoice and acceptance certificate matching
-- human-in-the-loop approval and audit trails
-- self-hosted AI, data ownership and security
+- AI invoice matching and duplicate detection
+- approval gates, human-in-the-loop and audit trails
+- self-hosted AI, data ownership, vendor lock-in and handover
 - AI agent teams for business operations
 
 ## Languages
